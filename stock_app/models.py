@@ -54,3 +54,5 @@ class DividendAnnouncement(models.Model):
 
     def __str__(self):
         return self.security.ticker
+
+#print test
